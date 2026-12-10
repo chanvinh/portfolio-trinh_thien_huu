@@ -1,0 +1,52 @@
+/* Print / PDF stylesheet: A4 portrait, one section per page, nothing split mid-figure. */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    background: var(--color-paper);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  html {
+    font-size: 12px;
+  }
+
+  /* Animated elements start hidden on screen; always show them on paper. */
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .print-page {
+    break-before: page;
+    min-height: 0 !important;
+    padding: 14mm 14mm !important;
+    border: 0 !important;
+  }
+
+  .print-cover {
+    height: 296mm;
+    min-height: 0 !important;
+    overflow: hidden;
+    padding: 14mm !important;
+  }
+
+  .print-fill {
+    min-height: 296mm !important;
+  }
+
+  figure,
+  .avoid-break {
+    break-inside: avoid;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+}
