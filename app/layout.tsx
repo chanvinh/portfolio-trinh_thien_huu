@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Trinh Thien Huu — Creative Design Portfolio",
     description,
-    images: [{ url: "/images/city-games-plus.png", width: 1496, height: 724 }],
+    images: [{ url: "/images/city-games-plus.jpg", width: 2400, height: 1152 }],
   },
 };
 

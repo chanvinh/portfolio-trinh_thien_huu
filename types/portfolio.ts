@@ -73,6 +73,7 @@ export interface Profile {
     program: string;
   };
   intro: string[];
+  certificates: { title: string; issuer: string; date: string; text: string; image: string; pdf: string }[];
   interests: string[];
   philosophy: string;
   experience: Experience[];

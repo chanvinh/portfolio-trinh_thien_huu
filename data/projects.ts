@@ -1,9 +1,9 @@
 import type { PortfolioImage, Project } from "@/types/portfolio";
 
 const cityGamesArt = {
-  src: "/images/city-games-plus.png",
-  width: 1496,
-  height: 724,
+  src: "/images/city-games-plus.jpg",
+  width: 2400,
+  height: 1152,
 } as const;
 
 const cityGamesCrop = (alt: string, caption: string, x: number, y: number, zoom: number): PortfolioImage => ({

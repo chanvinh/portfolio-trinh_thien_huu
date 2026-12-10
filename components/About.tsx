@@ -21,7 +21,7 @@ export function About() {
           <figure>
             <div className="relative mx-auto aspect-[4/5] max-w-xs overflow-hidden rounded-t-full bg-paper-2 md:max-w-none">
               <Image
-                src="/images/portrait.jpg"
+                src="/images/avatar.jpeg"
                 alt="Portrait of Trinh Thien Huu"
                 fill
                 sizes="(min-width: 768px) 30vw, 80vw"
@@ -41,7 +41,9 @@ export function About() {
           <Reveal className="space-y-5 text-lg leading-relaxed md:text-xl print:space-y-3">
             {profile.intro.map((p, i) => (
               <p key={i} className={i === 0 ? "text-2xl font-medium leading-snug md:text-3xl" : "text-muted"}>
-                {p}
+                {p.split(/\*\*(.+?)\*\*/).map((part, j) =>
+                  j % 2 ? <strong key={j} className={i === 0 ? "font-semibold text-accent" : "font-semibold text-ink"}>{part}</strong> : part,
+                )}
               </p>
             ))}
           </Reveal>

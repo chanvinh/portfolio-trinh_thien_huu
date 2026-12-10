@@ -7,9 +7,9 @@ export const gallery: GalleryItem[] = [
     category: "Marketing materials",
     year: "2025",
     image: {
-      src: "/images/city-games-plus.png",
-      width: 1496,
-      height: 724,
+      src: "/images/city-games-plus.jpg",
+      width: 2400,
+      height: 1152,
       alt: "City Games Plus promotional banner with mascot and arcade machines.",
     },
   },

@@ -7,18 +7,29 @@ export const profile: Profile = {
   name: "Trinh Thien Huu",
   nativeName: "Trịnh Thiên Hựu",
   dateOfBirth: "26 May 2003",
-  location: "Ho Chi Minh City, Vietnam",
+  location: "From Vietnam · Living in Taiwan",
   email: "trinhthienhuu2605@gmail.com",
-  phone: "+84 703 103 126",
+  phone: "0987136575",
   application: {
     university: "National Taichung University of Science and Technology (NTCUST)",
     department: "Department of Commercial Design",
     program: "Four-Year Bachelor's Degree (Four-Year Technical Education)",
   },
+  // **text** is rendered bold (see About.tsx).
   intro: [
-    "I am Trinh Thien Huu, an applicant from Ho Chi Minh City, Vietnam, with a strong interest in visual communication, graphic design and the way design helps businesses speak to people.",
-    "My path into design did not begin in a studio. I studied Information Technology and worked in retail merchandising and on-site store installations. Day after day I saw how display, layout and colour decide what customers notice first — and that is what made me want to study commercial design properly.",
-    "At NTCUST I hope to build a solid foundation in typography, layout, branding and advertising design, and learn to turn a commercial message into visuals that are clear, memorable and effective.",
+    "My name is **Trinh Thien Huu**. I am from **Vietnam** and currently living in **Taiwan**.",
+    "I graduated from a college program in **Network Administration**, and I have **worked both in Vietnam and in Taiwan**. These experiences taught me to be **independent, disciplined and adaptable**. I hope to **continue my studies in Taiwan** and build a **career in commercial design**.",
+    "My interest in design comes from **retail merchandising**: arranging products and displays in real stores, I saw how **display, layout and colour decide what customers notice first**. That is what made me want to study **commercial design** properly.",
+  ],
+  certificates: [
+    {
+      title: "Test of Chinese as a Foreign Language (TOCFL) — Level 2",
+      issuer: "Ministry of Education, Republic of China (Taiwan)",
+      date: "Nov 2026",
+      text: "Listening and Reading Comprehension · Reg. No. TLR11558553",
+      image: "/images/certificate-tocfl.jpg",
+      pdf: "/certificate.pdf",
+    },
   ],
   interests: [
     "Visual communication",

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { profile } from "@/data/profile";
 import { Reveal } from "./Reveal";
 import { Section } from "./Section";
@@ -60,6 +61,34 @@ export function Experience() {
             </li>
           ))}
         </ol>
+      </Reveal>
+
+      <Reveal className="avoid-break mt-16 print:mt-8">
+        <h3 className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-muted">Certificates</h3>
+        <ul className="grid gap-6 sm:grid-cols-2 print:grid-cols-1">
+          {/* print: small image beside the text so it fits under Education on the same page */}
+          {profile.certificates.map((c) => (
+            <li key={c.title} className="print:grid print:grid-cols-[14rem_1fr] print:items-center print:gap-6">
+              <a href={c.pdf} target="_blank" rel="noopener noreferrer" className="group block">
+                <Image
+                  src={c.image}
+                  alt={`Certificate: ${c.title}`}
+                  width={2339}
+                  height={1654}
+                  sizes="(min-width: 640px) 45vw, 90vw"
+                  className="w-full rounded-xl border border-line transition-opacity group-hover:opacity-90"
+                />
+              </a>
+              <div>
+                <p className="mt-3 font-semibold print:mt-0">{c.title}</p>
+                <p className="text-sm text-muted">
+                  {c.issuer} · {c.date}
+                </p>
+                <p className="mt-1 text-sm leading-relaxed">{c.text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </Reveal>
     </Section>
   );

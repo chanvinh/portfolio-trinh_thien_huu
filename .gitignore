@@ -2,3 +2,6 @@ node_modules
 .next
 next-env.d.ts
 *.tsbuildinfo
+
+# Source file of the banner (176 MB, over GitHub limit); the site uses public/images/city-games-plus.jpg
+public/banner.pdf
