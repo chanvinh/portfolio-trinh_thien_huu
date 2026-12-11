@@ -25,7 +25,7 @@ export function About() {
                 alt="Portrait of Trinh Thien Huu"
                 fill
                 sizes="(min-width: 768px) 30vw, 80vw"
-                className="scale-[1.06] object-cover object-top"
+                className="object-cover object-top"
               />
             </div>
             <figcaption className="mt-4 text-sm">
