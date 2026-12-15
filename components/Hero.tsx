@@ -30,7 +30,7 @@ export function Hero() {
           transition={{ duration: 1.4, ease, delay: 0.2 }}
         />
         <motion.div
-          className="reveal absolute right-[30vw] top-[44%] h-[24vw] max-h-[340px] w-[12vw] max-w-[170px] rounded-l-full bg-cobalt"
+          className="reveal absolute right-[30vw] top-[44%] hidden md:block print:block h-[24vw] max-h-[340px] w-[12vw] max-w-[170px] rounded-l-full bg-cobalt"
           initial={{ x: 60, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 1.2, ease, delay: 0.6 }}
@@ -42,7 +42,7 @@ export function Hero() {
           transition={{ duration: 1.2, ease, delay: 0.8 }}
         />
         <motion.div
-          className="reveal absolute right-[24vw] top-[20%] aspect-square w-[6vw] max-w-[84px] rounded-full border-2 border-ink"
+          className="reveal absolute right-[24vw] top-[20%] hidden md:block print:block aspect-square w-[6vw] max-w-[84px] rounded-full border-2 border-ink"
           initial={{ scale: 0 }}
           animate={{ scale: 1 }}
           transition={{ duration: 0.9, ease, delay: 1 }}
