@@ -13,6 +13,19 @@ const cityGamesCrop = (alt: string, caption: string, x: number, y: number, zoom:
   crop: { x, y, zoom },
 });
 
+const characterArt = {
+  src: "/images/character-games.jpg",
+  width: 2048,
+  height: 1423,
+} as const;
+
+const characterCrop = (alt: string, caption: string, x: number, y: number, zoom: number): PortfolioImage => ({
+  ...characterArt,
+  alt,
+  caption,
+  crop: { x, y, zoom },
+});
+
 export const projects: Project[] = [
   {
     slug: "city-games-plus",
@@ -78,6 +91,71 @@ export const projects: Project[] = [
     finalNote:
       "The final banner reads in three steps — headline, mascot, brand — and communicates the fun of the arcade at a glance.",
     tools: ["Adobe Photoshop", "Adobe Illustrator"],
+  },
+  {
+    slug: "character-illustration",
+    number: "02",
+    title: "Character Illustration",
+    category: "Illustration & Character Design",
+    client: "Personal project",
+    year: "2025",
+    summary:
+      "A digital portrait of a long-haired heroine in a white robe with a crimson embroidered collar — built from a planned colour palette and a reference sketch.",
+    cover: {
+      ...characterArt,
+      alt: "Work-in-progress digital painting in Procreate: a young woman with long dark-violet hair, a white robe and a red embroidered collar, with a colour-palette sheet and reference sketch open beside the canvas.",
+    },
+    overview: [
+      "This is a personal character study painted digitally. The aim was to design a calm, elegant heroine and carry her from a small reference sketch to a full-size coloured portrait.",
+      "The screenshot shows the working canvas together with the reference panel, so the colour plan and the original sketch can be seen next to the painting itself.",
+    ],
+    objectives: [
+      "Design a character whose personality reads from face, hair and costume.",
+      "Plan colours in advance with a named palette instead of choosing them on the canvas.",
+      "Practise clean linework and soft skin shading in a digital workflow.",
+    ],
+    concept: [
+      "The character is quiet but confident: a slight tilt of the head, a direct gaze and loose hair that frames the face.",
+      "Deep violet hair and a white robe create strong contrast, while the crimson collar with its floral embroidery adds one warm accent that pulls the eye to the face.",
+      "Soft blush and peach skin tones keep the portrait gentle against the cool grey-violet background.",
+    ],
+    palette: [
+      { name: "Midnight Violet", hex: "#40374A" },
+      { name: "Porcelain Skin", hex: "#FBE0CF" },
+      { name: "Collar Crimson", hex: "#A72A39" },
+      { name: "Moon White", hex: "#E4ECF7" },
+      { name: "Dusk Grey", hex: "#9092A7" },
+    ],
+    conceptImages: [
+      characterCrop("Detail: the character's face with soft blush and a direct gaze", "Face — expression and soft shading carry the character.", 63, 41, 2.4),
+      characterCrop("Detail: the crimson collar with floral embroidery", "Collar — one warm accent that leads the eye to the face.", 73, 57, 3),
+    ],
+    process: [
+      {
+        title: "Reference sketch",
+        text: "Started with a small full-figure sketch to settle the pose, hairstyle and costume before working at full size.",
+      },
+      {
+        title: "Colour palette",
+        text: "Built a named swatch sheet for hair, skin, lips, collar and robe so every colour on the canvas comes from a plan.",
+      },
+      {
+        title: "Linework",
+        text: "Redrew the portrait at a larger scale with confident lines, using many thin strokes to give the hair movement and volume.",
+      },
+      {
+        title: "Flat colour & shading",
+        text: "Laid in flat colours from the palette, then added blush, lip colour and soft shadows to bring the face to life.",
+      },
+    ],
+    processImages: [
+      characterCrop("Detail: the colour-palette sheet with named swatches", "Palette sheet — colours planned and named before painting.", 13, 28, 3.6),
+      characterCrop("Detail: the small reference sketch of the full character", "Reference — the first sketch that set the pose and costume.", 31, 27, 3),
+      characterCrop("Detail: hair linework with many thin strokes", "Hair — layered strokes give movement and volume.", 93, 58, 2.4),
+    ],
+    finalNote:
+      "The portrait moves from plan to painting in clear steps — sketch, palette, line, colour — and the character's calm personality reads at a glance.",
+    tools: ["Procreate"],
   },
 ];
 
