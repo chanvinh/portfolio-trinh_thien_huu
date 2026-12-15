@@ -27,6 +27,9 @@
     min-height: 0 !important;
     padding: 14mm 14mm !important;
     border: 0 !important;
+    /* Repeat the padding on every page a long section spills onto, so continued content keeps its margins. */
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
   }
 
   .print-cover {
