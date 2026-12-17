@@ -16,7 +16,7 @@ export function Gallery() {
         </>
       }
     >
-      <ul className="columns-1 gap-6 md:columns-2 [&>li]:mb-6">
+      <ul className="columns-1 gap-6 md:columns-2 print:columns-2 [&>li]:mb-6">
         {gallery.map((item, i) => (
           <li key={item.image.src + i} className={`break-inside-avoid ${gallery.length === 1 ? "md:[column-span:all]" : ""}`}>
             <Reveal delay={(i % 2) * 0.1}>

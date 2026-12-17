@@ -34,6 +34,8 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
     ["Year", p.year],
     ["Tools", p.tools.join(", ")],
   ];
+  // Portrait artwork at full width would be taller than the screen/page, so cap its width.
+  const fit = p.cover.height > p.cover.width ? "mx-auto max-w-xl print:max-w-[100mm]" : "";
 
   return (
     <article className="px-6 md:px-12">
@@ -54,7 +56,7 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
           </dl>
         </Reveal>
         <Reveal delay={0.15} className="mt-12">
-          <figure className="overflow-hidden rounded-2xl">
+          <figure className={`overflow-hidden rounded-2xl ${fit}`}>
             <ArtImage image={p.cover} sizes="100vw" priority />
           </figure>
         </Reveal>
@@ -130,7 +132,9 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
         </Block>
         <Reveal>
           <figure className="avoid-break -mx-6 bg-ink p-6 md:-mx-12 md:p-12 print:mx-0 print:rounded-2xl">
-            <ArtImage image={p.cover} sizes="100vw" className="rounded-lg" />
+            <div className={fit}>
+              <ArtImage image={p.cover} sizes="100vw" className="rounded-lg" />
+            </div>
             <figcaption className="mt-4 flex justify-between text-sm text-paper/70">
               <span>{p.title} — final artwork</span>
               <span>{p.year}</span>

@@ -13,4 +13,15 @@ export const gallery: GalleryItem[] = [
       alt: "City Games Plus promotional banner with mascot and arcade machines.",
     },
   },
+  {
+    title: "Character Illustration — Lotus Portrait",
+    category: "Illustrations",
+    year: "2025",
+    image: {
+      src: "/images/character-games.jpg",
+      width: 1448,
+      height: 2048,
+      alt: "Digital portrait of a young woman in a crimson robe with lotus flowers, on a pink background from Pinterest.",
+    },
+  },
 ];

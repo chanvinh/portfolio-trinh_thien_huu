@@ -15,8 +15,8 @@ const cityGamesCrop = (alt: string, caption: string, x: number, y: number, zoom:
 
 const characterArt = {
   src: "/images/character-games.jpg",
-  width: 2048,
-  height: 1423,
+  width: 1448,
+  height: 2048,
 } as const;
 
 const characterCrop = (alt: string, caption: string, x: number, y: number, zoom: number): PortfolioImage => ({
@@ -100,61 +100,61 @@ export const projects: Project[] = [
     client: "Personal project",
     year: "2025",
     summary:
-      "A digital portrait of a long-haired heroine in a white robe with a crimson embroidered collar — built from a planned colour palette and a reference sketch.",
+      "A hand-drawn digital portrait of a young woman in a crimson robe embroidered with lotus flowers — calm, elegant and rooted in traditional Asian motifs.",
     cover: {
       ...characterArt,
-      alt: "Work-in-progress digital painting in Procreate: a young woman with long dark-violet hair, a white robe and a red embroidered collar, with a colour-palette sheet and reference sketch open beside the canvas.",
+      alt: "Digital illustration of a young woman with long dark-violet hair in a half-up bun with a gold flower hairpin, violet eyes and a crimson high-collared robe decorated with pink and white lotus flowers and green lotus leaves, in front of a soft pink background with a blossom branch and a red lantern.",
     },
     overview: [
-      "This is a personal character study painted digitally. The aim was to design a calm, elegant heroine and carry her from a small reference sketch to a full-size coloured portrait.",
-      "The screenshot shows the working canvas together with the reference panel, so the colour plan and the original sketch can be seen next to the painting itself.",
+      "This is a personal character illustration painted digitally. The aim was to design a calm, elegant heroine and take her from a small reference sketch to a finished, fully coloured portrait.",
+      "The character, her costume and every detail on her were drawn by hand. The soft pink background with the blossom branch and lantern is a stock image from Pinterest, used to set the mood and placed behind the finished figure.",
     ],
     objectives: [
-      "Design a character whose personality reads from face, hair and costume.",
+      "Design a character whose personality reads from her pose, face and costume.",
       "Plan colours in advance with a named palette instead of choosing them on the canvas.",
-      "Practise clean linework and soft skin shading in a digital workflow.",
+      "Practise clean linework, soft skin shading and detailed costume decoration.",
     ],
     concept: [
-      "The character is quiet but confident: a slight tilt of the head, a direct gaze and loose hair that frames the face.",
-      "Deep violet hair and a white robe create strong contrast, while the crimson collar with its floral embroidery adds one warm accent that pulls the eye to the face.",
-      "Soft blush and peach skin tones keep the portrait gentle against the cool grey-violet background.",
+      "The character is quiet and composed: a gentle tilt of the head, half-closed violet eyes and loose hair that frames the face.",
+      "Lotus flowers are the main motif. In Asian culture the lotus stands for purity and grace, so pink and white lotuses with large green leaves cover the robe and carry that meaning into the costume.",
+      "Deep violet hair against a crimson robe creates strong contrast, while small accents — a gold hairpin with a red flower and a blossom embroidered on the collar — lead the eye back to the face.",
     ],
     palette: [
-      { name: "Midnight Violet", hex: "#40374A" },
+      { name: "Ink Violet", hex: "#30263E" },
       { name: "Porcelain Skin", hex: "#FBE0CF" },
-      { name: "Collar Crimson", hex: "#A72A39" },
-      { name: "Moon White", hex: "#E4ECF7" },
-      { name: "Dusk Grey", hex: "#9092A7" },
+      { name: "Robe Crimson", hex: "#A23448" },
+      { name: "Lotus Pink", hex: "#D55E8A" },
+      { name: "Lotus Leaf", hex: "#709C45" },
     ],
     conceptImages: [
-      characterCrop("Detail: the character's face with soft blush and a direct gaze", "Face — expression and soft shading carry the character.", 63, 41, 2.4),
-      characterCrop("Detail: the crimson collar with floral embroidery", "Collar — one warm accent that leads the eye to the face.", 73, 57, 3),
+      characterCrop("Detail: the character's face with violet eyes and soft blush", "Face — a calm expression and soft shading carry the character.", 38, 46, 2.4),
+      characterCrop("Detail: the gold hairpin with a red flower and hanging beads", "Hairpin — a small gold accent that frames the head.", 65, 11, 3),
     ],
     process: [
       {
-        title: "Reference sketch",
-        text: "Started with a small full-figure sketch to settle the pose, hairstyle and costume before working at full size.",
+        title: "Sketch & palette",
+        text: "Started with a small full-figure sketch to settle the pose and costume, and built a named swatch sheet so every colour came from a plan.",
       },
       {
-        title: "Colour palette",
-        text: "Built a named swatch sheet for hair, skin, lips, collar and robe so every colour on the canvas comes from a plan.",
+        title: "Linework & colour",
+        text: "Redrew the portrait at full size with many thin strokes for the hair, then laid in flat colours and added blush and soft shadows to the face.",
       },
       {
-        title: "Linework",
-        text: "Redrew the portrait at a larger scale with confident lines, using many thin strokes to give the hair movement and volume.",
+        title: "Costume details",
+        text: "Painted the lotus flowers and leaves across the robe, the embroidered blossom on the collar and the gold hairpin.",
       },
       {
-        title: "Flat colour & shading",
-        text: "Laid in flat colours from the palette, then added blush, lip colour and soft shadows to bring the face to life.",
+        title: "Background",
+        text: "Placed the finished figure on a soft pink background image from Pinterest, with a blossom branch and lantern that match the robe's colours.",
       },
     ],
     processImages: [
-      characterCrop("Detail: the colour-palette sheet with named swatches", "Palette sheet — colours planned and named before painting.", 13, 28, 3.6),
-      characterCrop("Detail: the small reference sketch of the full character", "Reference — the first sketch that set the pose and costume.", 31, 27, 3),
-      characterCrop("Detail: hair linework with many thin strokes", "Hair — layered strokes give movement and volume.", 93, 58, 2.4),
+      characterCrop("Detail: the embroidered blossom on the crimson collar", "Collar — a small embroidered blossom on the crimson robe.", 56, 66, 3.4),
+      characterCrop("Detail: a pink lotus flower and green lotus leaf on the robe", "Lotus — the main motif, painted across the robe.", 26, 91, 2.6),
+      characterCrop("Detail: the background blossom branch, from a Pinterest image", "Background — stock image from Pinterest, not drawn by me.", 93, 22, 2.6),
     ],
     finalNote:
-      "The portrait moves from plan to painting in clear steps — sketch, palette, line, colour — and the character's calm personality reads at a glance.",
+      "The finished portrait moves from plan to painting in clear steps — sketch, palette, line, colour, costume — and the character's calm personality reads at a glance. Background image: Pinterest.",
     tools: ["Procreate"],
   },
 ];
