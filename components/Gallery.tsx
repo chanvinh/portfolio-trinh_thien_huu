@@ -16,14 +16,15 @@ export function Gallery() {
         </>
       }
     >
-      <ul className="columns-1 gap-6 md:columns-2 print:columns-2 [&>li]:mb-6">
+      {/* Row-by-row grid (not masonry columns) so the reading order matches Selected Works; equal 3:2 frames keep rows even without cropping the art. */}
+      <ul className="grid gap-6 md:grid-cols-2 print:grid-cols-2">
         {gallery.map((item, i) => (
-          <li key={item.image.src + i} className={`break-inside-avoid ${gallery.length === 1 ? "md:[column-span:all]" : ""}`}>
+          <li key={item.image.src + i} className={`avoid-break ${gallery.length === 1 ? "md:col-span-2 print:col-span-2" : ""}`}>
             <Reveal delay={(i % 2) * 0.1}>
               <figure className="group">
                 <div className="overflow-hidden rounded-2xl bg-paper-2">
-                  <div className="transition-transform duration-700 ease-editorial group-hover:scale-[1.03]">
-                    <ArtImage image={item.image} sizes="(min-width: 768px) 50vw, 100vw" />
+                  <div className="aspect-[3/2] transition-transform duration-700 ease-editorial group-hover:scale-[1.03]">
+                    <ArtImage image={item.image} sizes="(min-width: 768px) 50vw, 100vw" className="h-full object-contain" />
                   </div>
                 </div>
                 <figcaption className="mt-3 flex items-baseline justify-between gap-4 text-sm">
