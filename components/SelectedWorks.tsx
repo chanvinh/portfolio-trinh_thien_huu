@@ -23,8 +23,9 @@ export function SelectedWorks() {
             <Reveal className="avoid-break">
               <Link href={`/works/${p.slug}`} className="group block" aria-label={`View project: ${p.title}`}>
                 <div className="overflow-hidden rounded-2xl bg-paper-2">
-                  <div className="transition-transform duration-700 ease-editorial group-hover:scale-[1.03] print:aspect-[3/2]">
-                    <ArtImage image={p.cover} sizes="(min-width: 768px) 90vw, 100vw" className="print:h-full print:object-contain" />
+                  {/* Equal 3:2 frames keep side-by-side projects level without cropping the art; the full-width first project keeps its own shape on screen. */}
+                  <div className={`transition-transform duration-700 ease-editorial group-hover:scale-[1.03] ${i === 0 ? "print:aspect-[3/2]" : "aspect-[3/2]"}`}>
+                    <ArtImage image={p.cover} sizes="(min-width: 768px) 90vw, 100vw" className={i === 0 ? "print:h-full print:object-contain" : "h-full object-contain"} />
                   </div>
                 </div>
                 <div className="mt-6 grid gap-4 md:grid-cols-12 md:items-start print:grid-cols-[auto_1fr] print:gap-x-3">
