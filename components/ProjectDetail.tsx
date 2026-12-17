@@ -35,6 +35,9 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
     ["Tools", p.tools.join(", ")],
   ];
   // Portrait artwork at full width would be taller than the screen/page, so cap its width.
+  // Section numbers count up, so an optional section (story) does not leave a gap.
+  let section = 0;
+  const n = () => String(++section).padStart(2, "0");
   const fit = p.cover.height > p.cover.width ? "mx-auto max-w-xl print:max-w-[100mm]" : "";
 
   return (
@@ -61,7 +64,7 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
           </figure>
         </Reveal>
         <div className="mt-16 space-y-16 print:mt-10 print:space-y-10">
-          <Block n="01" title="Project Overview">
+          <Block n={n()} title="Project Overview">
             <div className="space-y-4 text-lg leading-relaxed">
               {p.overview.map((t, i) => (
                 <p key={i} className={i ? "text-muted" : ""}>
@@ -70,7 +73,7 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
               ))}
             </div>
           </Block>
-          <Block n="02" title="Design Objectives">
+          <Block n={n()} title="Design Objectives">
             <ol className="grid gap-4 sm:grid-cols-3">
               {p.objectives.map((o, i) => (
                 <li key={i} className="rounded-2xl bg-ink p-5 text-paper">
@@ -84,7 +87,7 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
       </div>
 
       <section className="print-page space-y-16 pb-12 print:space-y-10">
-        <Block n="03" title="Creative Concept">
+        <Block n={n()} title="Creative Concept">
           <div className="space-y-4 text-lg leading-relaxed">
             {p.concept.map((t, i) => (
               <p key={i} className={i ? "text-muted" : "font-medium"}>
@@ -108,7 +111,32 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
           ))}
         </Reveal>
 
-        <Block n="04" title="Design Process">
+        {p.story && (
+          <>
+            <Block n={n()} title="The Story">
+              <p className="text-lg leading-relaxed text-muted">Read the book spread by spread — each picture is paired with a short retelling of that moment.</p>
+            </Block>
+            <ol className="space-y-14 print:grid print:grid-cols-2 print:gap-x-6 print:gap-y-5 print:space-y-0">
+              {p.story.map((s, i) => (
+                <li key={s.image.src} className="avoid-break">
+                  <Reveal>
+                    <figure>
+                      <div className="overflow-hidden rounded-xl bg-paper-2">
+                        <ArtImage image={s.image} sizes="(min-width: 768px) 90vw, 100vw" />
+                      </div>
+                      <figcaption className="mt-4 grid gap-2 md:grid-cols-12 md:gap-10 print:mt-2 print:block">
+                        <span className="font-serif text-2xl italic text-accent md:col-span-4 print:text-lg">Spread {String(i + 1).padStart(2, "0")}</span>
+                        <p className="leading-relaxed md:col-span-8 print:text-xs print:leading-snug">{s.text}</p>
+                      </figcaption>
+                    </figure>
+                  </Reveal>
+                </li>
+              ))}
+            </ol>
+          </>
+        )}
+
+        <Block n={n()} title="Design Process">
           <ol className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
             {p.process.map((s, i) => (
               <li key={s.title} className="border-t border-line pt-4">
@@ -127,7 +155,7 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
       </section>
 
       <section className="print-page space-y-12 pb-24 print:space-y-8">
-        <Block n="05" title="Final Design">
+        <Block n={n()} title="Final Design">
           <p className="text-lg leading-relaxed">{p.finalNote}</p>
         </Block>
         <Reveal>
@@ -141,7 +169,7 @@ export function ProjectDetail({ project: p, headingLevel = 1 }: { project: Proje
             </figcaption>
           </figure>
         </Reveal>
-        <Block n="06" title="Tools Used">
+        <Block n={n()} title="Tools Used">
           <ul className="flex flex-wrap gap-3">
             {p.tools.map((t) => (
               <li key={t} className="rounded-full bg-accent px-5 py-2 font-medium text-white">

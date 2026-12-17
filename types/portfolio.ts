@@ -44,6 +44,8 @@ export interface Project {
   processImages: PortfolioImage[];
   finalNote: string;
   tools: string[];
+  /** Optional storytelling sequence (e.g. picture-book spreads), shown in order with a short narration each. */
+  story?: { image: PortfolioImage; text: string }[];
 }
 
 export type GalleryCategory =

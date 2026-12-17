@@ -17,14 +17,14 @@ export function SelectedWorks() {
         </>
       }
     >
-      <ul className="grid gap-x-8 gap-y-16 md:grid-cols-2 print:grid-cols-2">
+      <ul className="grid gap-x-8 gap-y-16 md:grid-cols-2 print:grid-cols-2 print:gap-y-8">
         {projects.map((p, i) => (
           <li key={p.slug} className={i === 0 ? "md:col-span-2 print:col-span-1" : ""}>
             <Reveal className="avoid-break">
               <Link href={`/works/${p.slug}`} className="group block" aria-label={`View project: ${p.title}`}>
                 <div className="overflow-hidden rounded-2xl bg-paper-2">
-                  <div className="transition-transform duration-700 ease-editorial group-hover:scale-[1.03]">
-                    <ArtImage image={p.cover} sizes="(min-width: 768px) 90vw, 100vw" />
+                  <div className="transition-transform duration-700 ease-editorial group-hover:scale-[1.03] print:aspect-[3/2]">
+                    <ArtImage image={p.cover} sizes="(min-width: 768px) 90vw, 100vw" className="print:h-full print:object-contain" />
                   </div>
                 </div>
                 <div className="mt-6 grid gap-4 md:grid-cols-12 md:items-start print:grid-cols-[auto_1fr] print:gap-x-3">

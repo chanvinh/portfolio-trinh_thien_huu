@@ -14,14 +14,14 @@ export const gallery: GalleryItem[] = [
     },
   },
   {
-    title: "Character Illustration — Lotus Portrait",
+    title: "Character Illustration — Áo Dài Portrait",
     category: "Illustrations",
-    year: "2025",
+    year: "2026",
     image: {
       src: "/images/character-games.jpg",
       width: 1448,
       height: 2048,
-      alt: "Digital portrait of a young woman in a crimson robe with lotus flowers, on a pink background from Pinterest.",
+      alt: "Digital portrait of a young woman in a red áo dài embroidered with lotus flowers, on a pink background from Pinterest.",
     },
   },
 ];

@@ -3,5 +3,8 @@ node_modules
 next-env.d.ts
 *.tsbuildinfo
 
-# Source file of the banner (176 MB, over GitHub limit); the site uses public/images/city-games-plus.jpg
-public/banner.pdf
+# Source PDFs (banner, picture-book spreads) are too large to commit; the site uses the JPGs in public/images.
+# Only the portfolio export and the certificate are published.
+public/*.pdf
+!public/TRINH-THIEN-HUU-Portfolio.pdf
+!public/certificate.pdf
