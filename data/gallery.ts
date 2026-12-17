@@ -24,4 +24,15 @@ export const gallery: GalleryItem[] = [
       alt: "Digital portrait of a young woman in a red áo dài embroidered with lotus flowers, on a pink background from Pinterest.",
     },
   },
+  {
+    title: "The Secret Garden — Picture Book",
+    category: "Illustrations",
+    year: "2026",
+    image: {
+      src: "/images/secret-garden/08.jpg",
+      width: 1800,
+      height: 1045,
+      alt: "Picture-book spread: Mary in a yellow skirt standing at the wooden door of the secret garden.",
+    },
+  },
 ];
